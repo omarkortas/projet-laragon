@@ -9,16 +9,16 @@ class Film extends Model
 {
     use HasFactory;
 
-    protected $fillable = [
-        'titre',
-        'anneesortie',
-        'description',
-        'duree',
-        'categorie_id'
-    ];
-
-    public function categorie()
-    {
-        return $this->belongsTo(Categorie::class);
-    }
+protected $fillable = [
+    'titre',
+    'anneesortie', // ✅ comme DB
+    'description',
+    'duree',
+    'categorie_id'
+];
+protected $hidden = ['created_at','updated_at'];
+public function categorie()
+{
+    return $this->belongsTo(Categorie::class);
+}
 }

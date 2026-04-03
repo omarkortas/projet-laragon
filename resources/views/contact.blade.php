@@ -2,7 +2,7 @@
 
 @section('titre', 'Contact')
 
-@section('contenu')
+@section(section: 'contenu')
 <div class="container mt-5">
     <div class="row card text-white bg-dark">
         <h4 class="card-header">Contactez-moi</h4>
